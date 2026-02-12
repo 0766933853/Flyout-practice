@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<FlyoutPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Flyout_practice.MainPage">
+
+    
+  <!--Left side Menu-->
+    <FlyoutPage.Flyout>
+        <ContentPage Title="Menu" BackgroundColor="Aqua">
+            <VerticalStackLayout Spacing="10" Padding="15">
+                <Label Text="Menu" FontSize="15" FontAttributes="Bold"/>
+                <Button Text="Profile" Clicked="Button_Clicked"/>
+                <Button Text="Payment" Clicked="Button_Clicked_1"/>
+                <Button Text="Settings" Clicked="Button_Clicked_2"/>
+            </VerticalStackLayout>
+        </ContentPage>
+    </FlyoutPage.Flyout>
+    <!--Main Menu-->
+    <FlyoutPage.Detail>
+        <NavigationPage>
+            <x:Arguments>
+                <ContentPage>
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                        <Label Text="Welcome to the Main Page" FontSize="20"/>
+                    </VerticalStackLayout>  
+                </ContentPage>
+            </x:Arguments>
+        </NavigationPage>
+     </FlyoutPage.Detail>
+            
+</FlyoutPage>
